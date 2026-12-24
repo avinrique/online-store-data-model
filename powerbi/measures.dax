@@ -1,0 +1,25 @@
+// In Power BI: Modeling > New measure. Add these one at a time, in this order.
+
+Total Sales =
+CALCULATE ( SUM ( fact_sales[sales_amount] ), KEEPFILTERS ( fact_sales[status] <> "CANCELLED" ) )
+
+Total Orders =
+CALCULATE ( DISTINCTCOUNT ( fact_sales[order_id] ), KEEPFILTERS ( fact_sales[status] <> "CANCELLED" ) )
+
+Units Sold =
+CALCULATE ( SUM ( fact_sales[quantity] ), KEEPFILTERS ( fact_sales[status] <> "CANCELLED" ) )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Total Orders] )
+
+Cancellation Rate =
+DIVIDE (
+    CALCULATE ( DISTINCTCOUNT ( fact_sales[order_id] ), KEEPFILTERS ( fact_sales[status] = "CANCELLED" ) ),
+    DISTINCTCOUNT ( fact_sales[order_id] )
+)
+
+Sales Last Year =
+CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Sales Growth % =
+DIVIDE ( [Total Sales] - [Sales Last Year], [Sales Last Year] )

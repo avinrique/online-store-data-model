@@ -1,0 +1,21 @@
+product_id,name,price,stock_qty,image_key,category_id
+1,Phone X,19999.00,97,products/1.jpg,4
+2,Phone Lite,11999.00,58,products/2.jpg,4
+3,Phone Pro,42999.00,63,products/3.jpg,4
+4,Wireless Earbuds,2499.00,117,products/4.jpg,5
+5,Bluetooth Speaker,1799.00,88,products/5.jpg,5
+6,Headphones,3499.00,39,products/6.jpg,5
+7,Keyboard,1299.00,70,products/7.jpg,6
+8,Mouse,699.00,48,products/8.jpg,6
+9,Laptop Stand,1499.00,185,products/9.jpg,6
+10,Webcam,2199.00,195,products/10.jpg,6
+11,DBMS Textbook,650.00,28,products/11.jpg,7
+12,Python Textbook,799.00,8,products/12.jpg,7
+13,Statistics Textbook,720.00,169,products/13.jpg,7
+14,Mystery Novel,349.00,107,products/14.jpg,8
+15,Science Fiction Novel,399.00,157,products/15.jpg,8
+16,Mixer Grinder,3299.00,196,products/16.jpg,9
+17,Water Bottle,499.00,4,products/17.jpg,9
+18,Knife Set,899.00,61,products/18.jpg,9
+19,Table Lamp,1199.00,52,products/19.jpg,10
+20,Wall Clock,799.00,17,products/20.jpg,10

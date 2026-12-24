@@ -1,0 +1,11 @@
+category_id,name,parent_id
+1,Electronics,
+2,Books,
+3,Home,
+4,Mobiles,1
+5,Audio,1
+6,Computer Accessories,1
+7,Textbooks,2
+8,Fiction,2
+9,Kitchen,3
+10,Decor,3
